@@ -1,0 +1,13 @@
+<section>
+  <h2>Experience</h2>
+  {{#if experience.length}}
+    {{#each experience}}
+      <div class="exp">
+        <strong>{{role}}</strong> at {{company}} <span>({{period}})</span>
+        <div><span>{{details}}</span></div>
+      </div>
+    {{/each}}
+  {{else}}
+    <p>No experience listed.</p>
+  {{/if}}
+</section>

@@ -1,0 +1,12 @@
+<section>
+  <h2>Skills</h2>
+  {{#if skills.length}}
+    <ul>
+      {{#each skills}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  {{else}}
+    <p>No skills listed.</p>
+  {{/if}}
+</section>

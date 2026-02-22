@@ -1,0 +1,12 @@
+<section>
+  <h2>Education</h2>
+  {{#if education.length}}
+    {{#each education}}
+      <div class="edu">
+        <strong>{{degree}}</strong> - {{school}} <span>({{year}})</span>
+      </div>
+    {{/each}}
+  {{else}}
+    <p>No education listed.</p>
+  {{/if}}
+</section>

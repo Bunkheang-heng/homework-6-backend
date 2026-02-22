@@ -1,0 +1,29 @@
+<section>
+  <h2>Summary</h2>
+  <p>{{summary}}</p>
+</section>
+<section>
+  <h2>Skills</h2>
+  <ul>
+    {{#each skills}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ul>
+</section>
+<section>
+  <h2>Experience</h2>
+  {{#each experience}}
+    <div class="exp">
+      <strong>{{role}}</strong> at {{company}} ({{period}})<br>
+      <span>{{details}}</span>
+    </div>
+  {{/each}}
+</section>
+<section>
+  <h2>Education</h2>
+  {{#each education}}
+    <div class="edu">
+      <strong>{{degree}}</strong> - {{school}} ({{year}})
+    </div>
+  {{/each}}
+</section>
